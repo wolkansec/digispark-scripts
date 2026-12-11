@@ -1,4 +1,4 @@
-# digispark-scripts
+# Digispark ATtiny85 Payloads
 
 Digispark ATtiny85 için payload reposudur. Her tek başına
 derlenir hepsi "çıktıyı dosyaya yaz > base64 > dışarı gönder (exfill)"
